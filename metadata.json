@@ -1,0 +1,6 @@
+{
+  "name": "FinPulse AI - Investment & Portfolio Manager",
+  "description": "AI-powered portfolio tracking, asset intelligence, and predictive stock analysis for Indian & global markets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
